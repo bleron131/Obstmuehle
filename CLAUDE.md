@@ -39,8 +39,8 @@ Nie anbieten, persönlich vorbeizukommen.
 - **Öffnungszeiten (alte Website):** Mo–Mi und Fr–Sa morgens ab 08.30, nachmittags geschlossen, abends ab 16.30. Donnerstag Ruhetag. Sonn- und Feiertage morgens ab 09.30, abends ab 16.30. Schliesszeiten nennt die alte Seite nicht.
 - **Local.ch-Stern «Wünscht keine Werbung»:** nein (geprüft 16.12.2026).
 - **Seiten:** Einseiter (Hero, Gastgeber, Bilder-Slideshow, Öffnungszeiten mit Hinweis zur Karte, Reservation per mailto-Formular, Lage mit eigener Karte) + Impressum + Datenschutz. Code im Hauptordner für GitHub Pages.
-- **Design:** Stil «gastlich, bodenständig, festlich». Logo: echtes Logo (roter Apfel als «O», grünes Blatt, Pinselschrift), mit potrace nachgezeichnet in `img/logo-obstmuehle.svg`. Farben: Tischtuch #f8f7f3 (hell), Stube #2b2019 (dunkel), Apfelrot #b8291f, Blattgrün #9db12f, Polsterblau #4f6274. Schriften: Alegreya (Titel) und Alegreya Sans (Text), lokal, OFL.
+- **Design (V2, nach Vorbildern brechts.de und michaeljordansteakhouse.com):** Stil «Holz, Papier, Messing». Logo: echtes Logo (roter Apfel als «O», grünes Blatt, Pinselschrift), hell als `img/logo-obstmuehle-hell.svg` in Kopf und Fuss. Farben: Holz #1d1510, Papier #f1ebe0 mit feiner Körnung, Messing #b48a4c (Rahmen) und #8a6630 (Schrift auf Papier), Messing hell #d2ad6e, Apfelrot #b8291f. Schriften: Barlow Condensed (Titel in Versalien), Caveat (kleine Handschrift-Zeilen), Alegreya Sans (Text), lokal, OFL. Eckige Knöpfe ohne Punkte, Bilder im Messingrahmen, Umriss-Titel, gepunktete Trennlinien.
 - **Bilder:** alle von der alten Website (Stube, Braten, Teller, Wein, Küche, Tulpen, Gastgeber). Nur in geringer Auflösung vorhanden; bessere Originale beim Betrieb anfragen.
 - **Offen:** Speisekarte mit Preisen (gibt es online nirgends), Schliesszeiten, Fotos in höherer Auflösung.
 - **Sprache:** Deutsch (Schweiz), ss statt ß. Recht: Impressum nach UWG, Datenschutz nach revDSG.
-- **Status:** Demo-Entwurf V1 fertig und getestet (16.12.2026). Mail noch nicht gesendet.
+- **Status:** Demo-Entwurf V2 (neues Design nach Entwurfsbildern) fertig und getestet (16.12.2026). Mail noch nicht gesendet.
