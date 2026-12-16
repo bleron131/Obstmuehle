@@ -29,6 +29,7 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
 
 Für Anfragen an Betriebe immer `vorlage-email.md` verwenden und nur wenig anpassen.
 Nie anbieten, persönlich vorbeizukommen.
+Mails an Betriebe nur senden, wenn der Nutzer es ausdrücklich sagt. Sonst nur Entwürfe in Outlook anlegen, der Nutzer sendet oft selbst.
 
 ## Kunde
 
@@ -43,4 +44,4 @@ Nie anbieten, persönlich vorbeizukommen.
 - **Bilder:** alle von der alten Website (Stube, Braten, Teller, Wein, Küche, Tulpen, Gastgeber). Nur in geringer Auflösung vorhanden; bessere Originale beim Betrieb anfragen.
 - **Offen:** Speisekarte mit Preisen (gibt es online nirgends), Schliesszeiten, Fotos in höherer Auflösung.
 - **Sprache:** Deutsch (Schweiz), ss statt ß. Recht: Impressum nach UWG, Datenschutz nach revDSG.
-- **Status:** Demo-Entwurf V2 (neues Design nach Entwurfsbildern) fertig und getestet (16.12.2026). Mail noch nicht gesendet.
+- **Status:** Demo-Entwurf V2 (neues Design nach Entwurfsbildern) fertig und getestet (16.12.2026). Mail vom Nutzer selbst gesendet am 16.12.2026. Vorschau ohne Rückmeldung am 23.12.2026 offline nehmen.
