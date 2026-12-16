@@ -50,11 +50,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .textlink { font-weight: 700; color: var(--apfel); }
 
 /* Knöpfe */
-.punkt { display: inline-block; width: 0.55em; height: 0.55em; border-radius: 50%; background: currentColor; margin-right: 0.65em; flex: none; }
-.knopf { display: inline-flex; align-items: center; min-height: 3.1rem; padding: 0.7rem 1.6rem 0.7rem 1.3rem; border-radius: 999px; border: 1px solid currentColor; background: none; text-decoration: none; font-weight: 700; cursor: pointer; transition: transform 0.25s var(--weich), background-color 0.25s, color 0.25s; }
+.knopf { display: inline-flex; align-items: center; min-height: 3.1rem; padding: 0.7rem 1.6rem; border-radius: 999px; border: 1px solid currentColor; background: none; text-decoration: none; font-weight: 700; cursor: pointer; transition: transform 0.25s var(--weich), background-color 0.25s, color 0.25s; }
 .knopf:hover { transform: translateY(-2px); }
 .knopf--hell { background: var(--tuch); color: var(--tinte); border-color: var(--tuch); }
-.knopf--hell .punkt { background: var(--apfel); }
 .knopf--hell:hover { color: var(--apfel); }
 .knopf--voll { background: var(--apfel); color: var(--tuch); border-color: var(--apfel); }
 .knopf--voll:hover { color: var(--tuch); background: #9c2018; }
@@ -161,8 +159,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .woche td { font-size: 1.1rem; }
 .woche .zu { color: #a89d90; font-style: italic; }
 .woche .ruhetag td { font-family: var(--serif); font-style: italic; font-size: 1.3rem; color: var(--apfel-hell); }
-.woche tr.ist-heute th::before { content: ""; display: inline-block; width: 0.5em; height: 0.5em; border-radius: 50%; background: var(--blatt); margin-right: 0.55em; vertical-align: 0.12em; }
-.woche tr.ist-heute th::after { content: " heute"; font-family: var(--sans); font-style: normal; font-size: 0.85rem; color: var(--blatt); font-weight: 700; }
 @media (max-width: 35.99em) {
   .woche thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .woche tbody tr { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--linie-dunkel); padding: 0.9rem 0; }
@@ -206,7 +202,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .karte img { transition: transform 0.8s var(--weich); }
 .karte:hover img { transform: scale(1.03); }
 .karte__link { position: absolute; left: 1rem; bottom: 1rem; display: inline-flex; align-items: center; background: var(--stube); color: var(--tuch); border-radius: 999px; padding: 0.65rem 1.25rem; font-weight: 700; }
-.karte__link .punkt { background: var(--apfel-hell); }
 .karte:hover .karte__link { color: var(--tuch); }
 .karte__quelle { font-size: 0.85rem; color: var(--polster); margin-top: 0.6rem; }
 
@@ -272,3 +267,4 @@ button, input, select, textarea { font: inherit; color: inherit; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; }
   .js .hero__logo, .js .hero__titel, .js .hero .knopf, .js .hero .blatt { opacity: 1; transform: none; }
 }
+.woche tr.ist-heute th, .woche tr.ist-heute td { font-weight: 700; }
