@@ -83,7 +83,20 @@ window.__seite = function (h) {
       }
       var wochentag = new Intl.DateTimeFormat("de-CH", { weekday: "long" }).format(d);
       form.setAttribute("data-betreff", "Reservation Obstmühle – " + wochentag + ", " + teile[2] + "." + teile[1] + "." + teile[0] + ", " + essen.value + (zeit.value ? " um " + zeit.value + " Uhr" : ""));
+      form.setAttribute("data-tag-text", wochentag + ", " + teile[2] + "." + teile[1] + "." + teile[0]);
     }, true);
+    form.__mailText = function () {
+      var wert = function (id) { var f = form.querySelector(id); return f ? (f.value || "").trim() : ""; };
+      var z = ["Guten Tag", "", "ich möchte gerne einen Tisch reservieren.", "", "RESERVATION"];
+      z.push("Tag: " + form.getAttribute("data-tag-text"));
+      z.push("Essen: " + wert("#r-essen") + (wert("#r-zeit") ? " um " + wert("#r-zeit") + " Uhr" : ""));
+      z.push("Personen: " + wert("#r-personen"));
+      if (wert("#r-text")) z.push("", "BEMERKUNG", wert("#r-text"));
+      z.push("", "KONTAKT", "Name: " + wert("#r-name"), "Telefon: " + wert("#r-tel"));
+      if (wert("#r-mail")) z.push("E-Mail: " + wert("#r-mail"));
+      z.push("", "Bitte bestätigen Sie mir die Reservation kurz.", "", "Freundliche Grüsse", wert("#r-name"), "");
+      return z.join("\n");
+    };
   }
 };
 /* Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website */
@@ -276,7 +289,7 @@ window.__seite = function (h) {
           if (w) zeilen.push(f.getAttribute("data-mail-feld") + ": " + w);
         });
         var betreff = form.getAttribute("data-betreff") || "Anfrage über die Website";
-        var link = "mailto:" + form.getAttribute("data-mailto") + "?subject=" + encodeURIComponent(betreff) + "&body=" + encodeURIComponent(zeilen.join("\n") + "\n");
+        var link = "mailto:" + form.getAttribute("data-mailto") + "?subject=" + encodeURIComponent(betreff) + "&body=" + encodeURIComponent(typeof form.__mailText === "function" ? form.__mailText() : zeilen.join("\n") + "\n");
         zeigen("Ihr E-Mail-Programm öffnet sich mit der fertigen Nachricht. Bitte dort auf «Senden» klicken.", true);
         window.location.href = link;
       });
