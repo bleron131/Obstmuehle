@@ -32,15 +32,15 @@ Nie anbieten, persönlich vorbeizukommen.
 
 ## Kunde
 
-_(noch nicht ausgefüllt)_
-
-## Neues Kunden-Repo erstellen (gilt nur in der Vorlage `kunden-website-vorlage`)
-
-Claude kann hier keine Repos anlegen (GitHub antwortet mit 403). Ablauf:
-1. Nach dem Repo-Namen fragen, falls er fehlt (z. B. `schnitzelwirt-wien`).
-2. Den Nutzer bitten, das Repo selbst anzulegen: https://github.com/bleron131/kunden-website-vorlage/generate
-   → Name eintragen → **Public** → „Create repository“. Falls die Claude-App nur ausgewählte Repos sieht:
-   https://github.com/settings/installations → Claude → Repository access → neues Repo hinzufügen.
-3. Danach das Repo mit `add_repo` anhängen, klonen, Website hineinlegen, „Kunde“ in dessen CLAUDE.md ausfüllen, pushen.
-
-In einem Kunden-Repo (Kopie dieser Vorlage) diesen Abschnitt ignorieren bzw. löschen.
+- **Name:** Restaurant Obstmühle, Pia Gwerder und Urs Mörgeli (bisherige Website: https://www.obstmuehle.ch, Stand © 2016). Nicht im Handelsregister (Zefix leer).
+- **Was:** Restaurant in Schwyz. Urs Mörgeli kocht, Pia Gwerder führt den Service (laut MySwitzerland). Historisches Haus mit Stube, Terrasse.
+- **Zielgruppe:** Gäste aus Schwyz und Umgebung, die essen gehen, reservieren oder einen Anlass planen.
+- **Kontakt:** Grundstrasse 13, 6430 Schwyz. Tel. 041 811 18 88, info@obstmuehle.ch. Koordinaten 47.01931, 8.65806.
+- **Öffnungszeiten (alte Website):** Mo–Mi und Fr–Sa morgens ab 08.30, nachmittags geschlossen, abends ab 16.30. Donnerstag Ruhetag. Sonn- und Feiertage morgens ab 09.30, abends ab 16.30. Schliesszeiten nennt die alte Seite nicht.
+- **Local.ch-Stern «Wünscht keine Werbung»:** nein (geprüft 16.12.2026).
+- **Seiten:** Einseiter (Hero, Gastgeber, Bilder-Slideshow, Öffnungszeiten mit Hinweis zur Karte, Reservation per mailto-Formular, Lage mit eigener Karte) + Impressum + Datenschutz. Code im Hauptordner für GitHub Pages.
+- **Design:** Stil «gastlich, bodenständig, festlich». Logo: echtes Logo (roter Apfel als «O», grünes Blatt, Pinselschrift), mit potrace nachgezeichnet in `img/logo-obstmuehle.svg`. Farben: Tischtuch #f8f7f3 (hell), Stube #2b2019 (dunkel), Apfelrot #b8291f, Blattgrün #9db12f, Polsterblau #4f6274. Schriften: Alegreya (Titel) und Alegreya Sans (Text), lokal, OFL.
+- **Bilder:** alle von der alten Website (Stube, Braten, Teller, Wein, Küche, Tulpen, Gastgeber). Nur in geringer Auflösung vorhanden; bessere Originale beim Betrieb anfragen.
+- **Offen:** Speisekarte mit Preisen (gibt es online nirgends), Schliesszeiten, Fotos in höherer Auflösung.
+- **Sprache:** Deutsch (Schweiz), ss statt ß. Recht: Impressum nach UWG, Datenschutz nach revDSG.
+- **Status:** Demo-Entwurf V1 fertig und getestet (16.12.2026). Mail noch nicht gesendet.
